@@ -25,7 +25,7 @@
 ## 一一键安装
 
 ```bash
-git clone https://github.com/<your-name>/job-radar.git
+git clone https://github.com/Yoki-Wang/job-radar.git
 cd job-radar
 python install.py
 ```
@@ -124,6 +124,6 @@ python install.py --uninstall -p all   # 三个平台都删
 | `python` 不是 3.9+ | Windows 用 `py -3 install.py`；macOS 用 `python3 install.py` |
 | 脚本报 `python-docx` / `pypdf` 缺失 | `pip install pypdf python-docx`（只影响解析 PDF/Word 简历） |
 | 打分结果全是 70–77 分、薪资全是「面议」 | `salary_text` 没入库。检查取数是否只拿到了标题；详见 `SKILL.md` §6.1 |
-| 读不到浏览器页面 | 属正常降级：改走公开页并标注「未核验」，**不需要也没必要去登录或授权** |
+| 读不到浏览器页面 | 先按 `SKILL.md` §4.2 判断：工具查不了就说「看不到您的登录状态」，默认已登录继续查；仍拿不到再走移动版列表／公开页，标注「未核验」。**账号密码始终不需要发给任何人** |
 
 更多问题见 [../README.md 常见问题](../README.md#常见问题) 与 [COMPLIANCE.md](COMPLIANCE.md)。

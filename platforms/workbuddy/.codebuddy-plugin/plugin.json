@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Job Radar that finds still-open roles across job boards and tailors your resume to each one — wording and emphasis only, never fabricating experience.",
   "author": {
-    "name": "job-radar contributors"
+    "name": "Yoki-Wang"
   },
   "license": "MIT",
   "agents": [

@@ -8,7 +8,7 @@
   "descriptionEn": "A job-hunting toolkit that finds still-open roles across BOSS Zhipin, Liepin and public sources, screens each employer's public reviews, and tailors your resume to each target JD — wording and emphasis only, never fabricated.",
   "descriptionZh": "求职雷达：按硬条件全网挑还在招的岗位，标清薪资、地址与公司风评，再按岗位逐条改简历——只调表述和重点，绝不编造经历。",
   "author": {
-    "name": "job-radar contributors"
+    "name": "Yoki-Wang"
   },
   "license": "MIT",
   "category": "operations",

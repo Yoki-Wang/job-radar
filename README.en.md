@@ -31,7 +31,7 @@ Works with **WorkBuddy / Qwen Office / Doubao Work** — one set of content, thr
 Requires **Python 3.9+** (`pypdf`, `python-docx` optional, only for PDF/Word resumes).
 
 ```bash
-git clone https://github.com/<your-name>/job-radar.git
+git clone https://github.com/Yoki-Wang/job-radar.git
 cd job-radar
 python install.py            # auto-detect installed clients, install to all
 ```
@@ -64,7 +64,7 @@ Then open your client and say **"你好"** (hello) or **"帮我找工作"** (fin
    ↓
 Six card rounds: experience+team → target roles → salary+commute+cities → home address → other preferences → start
    ↓
-Retrieval (read the page already open in your browser → public pages fallback → semi-manual JD paste)
+Retrieval (send the BOSS login link → you log in locally → read the page → mobile list / public pages / semi-manual JD paste)
    ↓
 One report with five blocks: profile+brief / shortlist / excluded companies / per-role rewrites / summary
    ↓
@@ -73,7 +73,7 @@ One report with five blocks: profile+brief / shortlist / excluded companies / pe
 
 ## What it never does
 
-- **Never asks for credentials, never prompts you to log in, never performs identity verification**, and never judges or claims your account state.
+- **Never takes over your account**: you log in inside your own browser, credentials are never sent to the model, stored, or typed on your behalf.
 - **Never applies, messages or greets on your behalf.** Read-only browsing: no favorites, no "chat now", no "interested".
 - **No scrapers, no reverse-engineered APIs, no captcha bypass, no fingerprint spoofing, no reusing anyone's cookies.**
 - **Never uploads your resume or address.** Everything stays in `~/.job-radar/`; phone numbers and emails are masked in reports.
@@ -114,7 +114,7 @@ Edit only `skills/job-radar/`; all three platforms follow. See [docs/ARCHITECTUR
 ## FAQ
 
 **Do I need to log in to BOSS Zhipin?**
-No — and the AI should not manage your account anyway. It only reads pages you already have open; everything else comes from public pages, with missing fields marked "negotiable / unverified".
+Yes for full data — BOSS only exposes complete salary and JD text once logged in (Liepin needs no login). The skill sends you the BOSS entry link, **you log in inside your own browser and keep the credentials**, then say "done" and it reads the page. If the login state cannot be read, it will not keep asking you to log in again. Declining is fine too: it falls back to public pages and marks the fields "unverified".
 
 **Will it apply to the wrong job?**
 No. Read-only: no apply, no chat, no messages.
@@ -131,6 +131,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Site playbooks, scoring weights and word
 
 ## License
 
-[MIT](LICENSE). The copyright holder defaults to `job-radar contributors`; change it to your name or organization as you like.
+[MIT](LICENSE). Copyright holder: `Yoki-Wang`.
 
 > Disclaimer: this tool provides information retrieval and text-rewriting suggestions only — not career, legal or compensation advice. Job data and employer reputation come from public pages and public discussions, and may be stale or wrong. **Verify before you apply**, respect each job board's terms of service, and use at your own risk.
