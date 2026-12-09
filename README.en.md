@@ -6,6 +6,8 @@ Works with **WorkBuddy / Qwen Office / Doubao Work** — one set of content, thr
 
 **Available on the official WorkBuddy marketplace**: no need to clone this repo — search for **「找岗位改简历能手」** under Experts or Skills in the WorkBuddy client and install it there.
 
+> **Current version 0.1.0 (pre-release)**: the main flows work and are covered by smoke tests, but this has not been validated end to end yet — prompts and data contracts may still change. Issues are welcome.
+
 [中文说明](README.md) · [Install guide](docs/INSTALL.md) · [Architecture](docs/ARCHITECTURE.md) · [Privacy & compliance](docs/PRIVACY.md)
 
 ---

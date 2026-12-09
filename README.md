@@ -6,6 +6,8 @@
 
 **WorkBuddy 已上架官方平台**：无需 clone 仓库，直接在 WorkBuddy 客户端的「专家」或「技能」里搜索 **「找岗位改简历能手」** 即可安装使用。
 
+> **当前版本 0.1.0（预发布）**：主流程可用、有冒烟测试兜底，但尚未完成全面实测，话术与数据契约仍可能调整。发现问题的欢迎开 issue。
+
 [English](README.en.md) · [安装说明](docs/INSTALL.md) · [架构](docs/ARCHITECTURE.md) · [隐私与合规](docs/PRIVACY.md)
 
 ---
