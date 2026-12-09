@@ -22,6 +22,12 @@ import shutil
 import sys
 from pathlib import Path
 
+# 输出统一走 UTF-8：管道/重定向时 Windows 会用系统代码页（cp936、cp1252 等），
+# 中文与 ▸ ✓ 之类的符号直接抛 UnicodeEncodeError。与 skills/.../common.py 保持一致。
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
 REPO_ROOT = Path(__file__).resolve().parent
 SKILL_SRC = REPO_ROOT / "skills" / "job-radar"
 DEFAULT_HOME = Path.home() / ".job-radar"

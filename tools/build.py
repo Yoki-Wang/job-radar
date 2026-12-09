@@ -19,6 +19,11 @@ import sys
 import zipfile
 from pathlib import Path
 
+# 输出统一走 UTF-8，理由同 install.py：Windows 重定向到管道时默认系统代码页会崩。
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
 ROOT = Path(__file__).resolve().parent.parent
 SKILL = ROOT / "skills" / "job-radar"
 PLATFORMS = ROOT / "platforms"
