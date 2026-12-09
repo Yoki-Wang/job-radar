@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安装与排查
+    url: https://github.com/your-name/job-radar/blob/main/docs/INSTALL.md
+    about: 装不上、看不到技能、脚本报错，先看这里
+  - name: 合规与使用边界
+    url: https://github.com/your-name/job-radar/blob/main/docs/COMPLIANCE.md
+    about: 哪些能做、哪些不做、PR 红线

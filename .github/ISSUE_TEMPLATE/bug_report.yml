@@ -1,0 +1,67 @@
+name: Bug 反馈
+description: 装不上、跑不起来、结果不对
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提 issue 前请先看 [docs/INSTALL.md](../blob/main/docs/INSTALL.md) 的排查表。
+        **请勿粘贴真实简历、手机号、邮箱、住址或他人信息**，用脱敏样例。
+  - type: dropdown
+    id: client
+    attributes:
+      label: 客户端
+      options:
+        - WorkBuddy
+        - 千问办公
+        - 豆包工作
+        - 其他 / 手动安装
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 系统与 Python 版本
+      placeholder: Windows 11 / Python 3.13.1
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 卡在哪个环节
+      options:
+        - 安装（install.py / zip 上传）
+        - 首次对话没触发
+        - 六轮提问（卡片不出现 / 选项不对）
+        - 检索（读不到页面 / 城市切错 / 岗位太少）
+        - 打分（分数全挤在一起 / 薪资全是面议）
+        - 风评核查
+        - 简历改写建议
+        - 定时巡检
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 现象
+      description: 您说了什么、它回了什么、期望是什么
+      placeholder: |
+        我说「帮我找工作」，它直接开始检索，没有问硬条件。
+        期望：先发卡片问工龄、目标岗位、年薪、通勤、城市。
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关输出（可选）
+      description: 命令输出或报错。不要贴个人信息。
+      render: shell
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已移除所有真实个人信息
+          required: true
+        - label: 这是使用问题，不是绕过风控/批量抓取的需求
+          required: true

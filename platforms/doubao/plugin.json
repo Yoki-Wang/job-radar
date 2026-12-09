@@ -1,0 +1,63 @@
+{
+  "name": "job-radar",
+  "version": "1.0.0",
+  "description": "Job Radar that finds still-open roles across job boards, screens each employer's public reputation, and tailors your resume to every target JD — wording and emphasis only, never fabricated.",
+  "author": {
+    "name": "job-radar contributors"
+  },
+  "license": "MIT",
+  "agents": [
+    "./agents/job-radar.md"
+  ],
+  "skills": [
+    "./skills/job-radar"
+  ],
+  "expertType": "agent",
+  "agentName": "job-radar",
+  "displayName": {
+    "zh": "求职雷达",
+    "en": "Job Radar"
+  },
+  "profession": {
+    "zh": "求职雷达",
+    "en": "Job Radar"
+  },
+  "displayDescription": {
+    "zh": "求职雷达：用卡片问清您的硬条件，只挑还在招的岗位并标清薪资、地址与公司风评，再按岗位逐条改简历——只调表述和重点，不编造经历。",
+    "en": "Job Radar: asks for your hard constraints with cards, keeps only still-open jobs with salary, address and employer reputation, then tailors your resume per job — wording only, never invented."
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "09-OperationsHR",
+  "defaultInitPrompt": {
+    "zh": "你好，介绍一下你自己~",
+    "en": "Hello, tell me about yourself."
+  },
+  "tags": [
+    {
+      "zh": "搜索岗位信息",
+      "en": "Job Search"
+    },
+    {
+      "zh": "简历修改建议",
+      "en": "Resume Rewrite"
+    },
+    {
+      "zh": "能力缺口诊断",
+      "en": "Gap Analysis"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "你好，介绍一下你自己~",
+      "en": "Hello, tell me about yourself."
+    },
+    {
+      "zh": "帮我找岗位",
+      "en": "Find jobs for me."
+    },
+    {
+      "zh": "帮我改简历",
+      "en": "Review my resume."
+    }
+  ]
+}
