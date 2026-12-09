@@ -4,18 +4,22 @@
 
 Works with **WorkBuddy / Qwen Office / Doubao Work** — one set of content, three install commands.
 
+**Available on the official WorkBuddy marketplace**: no need to clone this repo — search for **「找岗位改简历能手」** under Experts or Skills in the WorkBuddy client and install it there.
+
 [中文说明](README.md) · [Install guide](docs/INSTALL.md) · [Architecture](docs/ARCHITECTURE.md) · [Privacy & compliance](docs/PRIVACY.md)
 
 ---
 
 ## What it does
 
-| Capability | Detail |
-|---|---|
-| **Find jobs** | Asks six hard constraints with selectable cards (years of experience & team size, target roles, annual salary, commute, cities, other preferences), searches city by city for roles **still open**, then returns one report: profile card + brief, shortlist table, excluded companies, per-role resume rewrites, and a summary |
-| **Screen employers** | Checks public sources (Maimai, Xiaohongshu, Weibo). Unpaid wages or forced unpaid overtime with evidence in the last 3 months → excluded; toxic culture, extreme overtime → kept but flagged ⚠️ |
-| **Tailor resume** | Per JD, returns `[Original] / [Rewrite] / [Evidence] / [Reason]` blocks. Only six operations allowed: reorder, merge, restructure, keyword alignment, cut redundancy, unify terminology. Gaps graded as packagable / learnable / real gap |
-| **Scheduled patrol** | Runs a local pass at a fixed time and pushes only deltas (new roles, pay raises, relisted roles, changed JDs) |
+
+| Capability           | Detail                                                                                                                                                                                                                                                                                                                          |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Find jobs**        | Asks six hard constraints with selectable cards (years of experience & team size, target roles, annual salary, commute, cities, other preferences), searches city by city for roles **still open**, then returns one report: profile card + brief, shortlist table, excluded companies, per-role resume rewrites, and a summary |
+| **Screen employers** | Checks public sources (Maimai, Xiaohongshu, Weibo). Unpaid wages or forced unpaid overtime with evidence in the last 3 months → excluded; toxic culture, extreme overtime → kept but flagged ⚠️                                                                                                                                 |
+| **Tailor resume**    | Per JD, returns `[Original] / [Rewrite] / [Evidence] / [Reason]` blocks. Only six operations allowed: reorder, merge, restructure, keyword alignment, cut redundancy, unify terminology. Gaps graded as packagable / learnable / real gap                                                                                       |
+| **Scheduled patrol** | Runs a local pass at a fixed time and pushes only deltas (new roles, pay raises, relisted roles, changed JDs)                                                                                                                                                                                                                   |
+
 
 **Core promise: wording and emphasis only — never fabricated experience.** No invented employers, projects, degrees, certificates, titles or numbers; no altered employment dates; no hidden gaps.
 
@@ -25,6 +29,8 @@ Works with **WorkBuddy / Qwen Office / Doubao Work** — one set of content, thr
 - **Role direction is a starting point, not a filter.** Long titles are split into core function + niche terms; 2–3 query variants per direction are unioned; results are graded exact / same-family / adjacent and **all kept**, just ordered lower.
 - **Scores that actually spread.** Eight Python scripts handle ingestion, dedup, scoring, commute estimation and report rendering. It self-checks salary coverage and score spread before delivering — a flat 70–77 board is treated as a failed run, not a report.
 - **Traceable rewrites.** Every suggestion must cite the original line. No evidence, no suggestion.
+
+
 
 ## Quick start
 
@@ -50,12 +56,16 @@ Then open your client and say **"你好"** (hello) or **"帮我找工作"** (fin
 
 **No terminal?** `python tools/build.py` produces four upload-ready packages in `dist/`:
 
-| Package | For |
-|---|---|
-| `dist/job-radar-skill.zip` | Generic single-skill bundle |
-| `dist/job-radar-workbuddy-expert.zip` | WorkBuddy expert package |
-| `dist/job-radar-doubao-expert.zip` | Doubao Work expert package |
-| `dist/job-radar-qwen-plugin.zip` | Qwen Office plugin |
+
+| Package                               | For                         |
+| ------------------------------------- | --------------------------- |
+| `dist/job-radar-skill.zip`            | Generic single-skill bundle |
+| `dist/job-radar-workbuddy-expert.zip` | WorkBuddy expert package    |
+| `dist/job-radar-doubao-expert.zip`    | Doubao Work expert package  |
+| `dist/job-radar-qwen-plugin.zip`      | Qwen Office plugin          |
+
+
+
 
 ## Flow
 
@@ -71,6 +81,8 @@ One report with five blocks: profile+brief / shortlist / excluded companies / pe
 "再找一轮" for another round; "每天 9 点帮我找合适的岗位" for a daily local run
 ```
 
+
+
 ## What it never does
 
 - **Never takes over your account**: you log in inside your own browser, credentials are never sent to the model, stored, or typed on your behalf.
@@ -78,6 +90,8 @@ One report with five blocks: profile+brief / shortlist / excluded companies / pe
 - **No scrapers, no reverse-engineered APIs, no captcha bypass, no fingerprint spoofing, no reusing anyone's cookies.**
 - **Never uploads your resume or address.** Everything stays in `~/.job-radar/`; phone numbers and emails are masked in reports.
 - Never claims it applied for you, and never invents an experience you did not have.
+
+
 
 ## Where data lives
 
@@ -133,6 +147,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Site playbooks, scoring weights and word
 
 [MIT](LICENSE). Copyright holder: `Yoki-Wang`.
 
-**Available on the official WorkBuddy marketplace**: no need to clone this repo — search for **「找岗位改简历能手」** under Experts or Skills in the WorkBuddy client and install it there.
-
 > Disclaimer: this tool provides information retrieval and text-rewriting suggestions only — not career, legal or compensation advice. Job data and employer reputation come from public pages and public discussions, and may be stale or wrong. **Verify before you apply**, respect each job board's terms of service, and use at your own risk.
+
