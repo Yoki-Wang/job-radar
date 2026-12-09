@@ -133,4 +133,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Site playbooks, scoring weights and word
 
 [MIT](LICENSE). Copyright holder: `Yoki-Wang`.
 
+**Available on the official WorkBuddy marketplace**: no need to clone this repo — search for **「找岗位改简历能手」** under Experts or Skills in the WorkBuddy client and install it there.
+
 > Disclaimer: this tool provides information retrieval and text-rewriting suggestions only — not career, legal or compensation advice. Job data and employer reputation come from public pages and public discussions, and may be stale or wrong. **Verify before you apply**, respect each job board's terms of service, and use at your own risk.
